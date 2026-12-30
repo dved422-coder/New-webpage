@@ -1,0 +1,6 @@
+{
+  "name": "Dinesh Emporium",
+  "description": "Vibrant color-blocked gift storefront featuring 1:32 alloy diecast cars, gilded lucky charms, insulated sippers, and artisanal purses with complimentary gift wrap.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

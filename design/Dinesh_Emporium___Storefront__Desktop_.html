@@ -1,0 +1,577 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dinesh Emporium — Gifts For Every Occasion</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="766567516e1cad7a===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'gold-brass': '#B47B12',
+        'on-gold-brass': '#1F1F1F',
+        'gold-tint': '#FEF3C7',
+        'on-gold-tint': '#78350F',
+        'amethyst-band': '#7C3AED',
+        'on-amethyst-band': '#FFFFFF',
+        'amethyst-tint': '#F3E8FF',
+        'on-amethyst-tint': '#4C1D95',
+        'coral-band': '#E11D48',
+        'on-coral-band': '#FFFFFF',
+        'coral-tint': '#FFE4E6',
+        'on-coral-tint': '#881337',
+        'cobalt-band': '#0284C7',
+        'on-cobalt-band': '#131313',
+        'cobalt-tint': '#E0F2FE',
+        'on-cobalt-tint': '#0C4A6E',
+        'emerald-band': '#047857',
+        'on-emerald-band': '#FFFFFF',
+        'emerald-tint': '#D1FAE5',
+        'on-emerald-tint': '#064E3B',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'light-primary': '#793EDF',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#B28CFF',
+        'light-on-primary-container': '#2E006B',
+        'light-secondary': '#CA003B',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFC2C5',
+        'light-on-secondary-container': '#930028',
+        'light-tertiary': '#0469A1',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#6FB7F3',
+        'light-on-tertiary-container': '#003352',
+        'light-error': '#C12048',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#F74B6D',
+        'light-on-error-container': '#510017',
+        'light-background': '#FDFCF8',
+        'light-on-background': '#383833',
+        'light-surface': '#FDFCF8',
+        'light-surface-dim': '#E4E3D8',
+        'light-surface-bright': '#FDFCF8',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FBF9F1',
+        'light-surface-container': '#F5F4EB',
+        'light-surface-container-high': '#EFEEE5',
+        'light-surface-container-highest': '#E9E9DE',
+        'light-on-surface': '#383833',
+        'light-surface-variant': '#E9E9DE',
+        'light-on-surface-variant': '#65655F',
+        'light-outline': '#81817A',
+        'light-outline-variant': '#BAB9B2',
+        'light-inverse-surface': '#0E0F0A',
+        'light-inverse-on-surface': '#9E9D96',
+        'light-inverse-primary': '#A476FF',
+        'dark-primary': '#BE9DFF',
+        'dark-on-primary': '#3D0088',
+        'dark-primary-container': '#B28CFF',
+        'dark-on-primary-container': '#2E006B',
+        'dark-secondary': '#FF6F7D',
+        'dark-on-secondary': '#49000F',
+        'dark-secondary-container': '#BE0037',
+        'dark-on-secondary-container': '#FFF6F5',
+        'dark-tertiary': '#7BC2FF',
+        'dark-on-tertiary': '#003C5F',
+        'dark-tertiary-container': '#6CB4F1',
+        'dark-on-tertiary-container': '#00314F',
+        'dark-error': '#FF6E84',
+        'dark-on-error': '#490013',
+        'dark-error-container': '#A70138',
+        'dark-on-error-container': '#FFB2B9',
+        'dark-background': '#0E0F0A',
+        'dark-on-background': '#F8F6EF',
+        'dark-surface': '#0E0F0A',
+        'dark-surface-dim': '#0E0F0A',
+        'dark-surface-bright': '#2B2D26',
+        'dark-surface-container-lowest': '#000000',
+        'dark-surface-container-low': '#13140F',
+        'dark-surface-container': '#191A15',
+        'dark-surface-container-high': '#1F201A',
+        'dark-surface-container-highest': '#252620',
+        'dark-on-surface': '#F8F6EF',
+        'dark-surface-variant': '#252620',
+        'dark-on-surface-variant': '#ACABA4',
+        'dark-outline': '#76766F',
+        'dark-outline-variant': '#484843',
+        'dark-inverse-surface': '#FBF9F1',
+        'dark-inverse-on-surface': '#555550',
+        'dark-inverse-primary': '#7337D9',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section-sm': '32px',
+        'section-md': '48px',
+        'section-lg': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Bricolage Grotesque"', 'sans-serif'],
+        'body': ['"Bricolage Grotesque"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '56px', letterSpacing: '-1px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-md': ['40px', { lineHeight: '44px', letterSpacing: '-0.75px', fontWeight: '800' }],
+        'display-md-mobile': ['28px', { lineHeight: '32px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.5px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface min-h-screen flex flex-col">
+
+  <!-- Announcement Ribbon -->
+  <div class="w-full bg-gold-brass text-on-gold-brass py-gutter-sm px-page-margin">
+    <div class="max-w-7xl mx-auto flex items-center justify-center gap-gutter-sm">
+      <span class="material-symbols-outlined text-[16px]" aria-hidden="true">featured_seasonal_and_gifts</span>
+      <span data-design-text-token="label-md" class="font-label text-label-md uppercase">Complimentary Gift Wrap &amp; Personal Note on Orders Above ₹999</span>
+    </div>
+  </div>
+
+  <!-- Shared Shell Header -->
+  <header class="sticky top-0 z-40 w-full bg-light-surface border-b border-light-outline-variant">
+    <div class="max-w-7xl mx-auto px-page-margin py-gutter-md flex items-center justify-between gap-gutter-xl">
+      <a href="../storefront-homepage-desktop/StorefrontHomepageDesktop.html" class="flex items-center gap-gutter-md">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrDGrRGBWz_YaCu3V7DI9OaLe4KVw0RkLIa5hk1n8ABoppaaMWpRln-AhO8TR2b_AyjJP-ZatZ1TaCgRP1IkloNx6kRnQDpxyct0j_gC3vRlWiz69vNAi_X3FUxz96VI5C1QlOOV8bKGuXCMdnY0wNQhJjdZygcc6aqBFu_SDnn3G5DZsTpYx37eNNfCTUjbtg6TC_jOcZeUtOzs2F-kmSHtz04ONHx98dLhVl53eOHHwuyNyzWBIIBoRSpiJJfl" alt="Dinesh Emporium emblem" class="w-12 h-12 rounded-full object-cover border border-light-outline-variant" data-stitch-original-src="b45ee93978c04fc8===../../images/dinesh_emporium_logo.jpg">
+        <div class="flex flex-col">
+          <span data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Dinesh Emporium</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-on-surface-variant">Gifts For Every Occasion</span>
+        </div>
+      </a>
+
+      <nav aria-label="Primary categories" class="flex items-center gap-gutter-xl">
+        <a href="../gift-catalog-desktop/GiftCatalogDesktop.html?cat=diecast" data-design-text-token="label-lg" class="font-label text-label-lg uppercase text-light-on-surface hover:text-coral-band transition-colors duration-state-change">Diecast Cars</a>
+        <a href="../gift-catalog-desktop/GiftCatalogDesktop.html?cat=charms" data-design-text-token="label-lg" class="font-label text-label-lg uppercase text-light-on-surface hover:text-emerald-band transition-colors duration-state-change">Lucky Charms</a>
+        <a href="../gift-catalog-desktop/GiftCatalogDesktop.html?cat=sippers" data-design-text-token="label-lg" class="font-label text-label-lg uppercase text-light-on-surface hover:text-cobalt-band transition-colors duration-state-change">Sippers</a>
+        <a href="../gift-catalog-desktop/GiftCatalogDesktop.html?cat=purses" data-design-text-token="label-lg" class="font-label text-label-lg uppercase text-light-on-surface hover:text-amethyst-band transition-colors duration-state-change">Purses</a>
+      </nav>
+
+      <div class="flex items-center gap-gutter-md">
+        <a href="../gift-catalog-desktop/GiftCatalogDesktop.html" aria-label="Search gifts" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">search</span>
+        </a>
+        <a href="../cart-checkout-desktop/CartCheckoutDesktop.html" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-on-primary-container transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">shopping_bag</span>
+          <span data-design-text-token="label-lg">Gift Bag</span>
+          <span id="header-bag-count" data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="inline-flex items-center justify-center min-w-6 h-6 px-gutter-xs rounded-full bg-light-secondary text-light-on-secondary font-label text-label-sm tabular-nums">
+            <span data-design-text-token="label-sm">3</span>
+          </span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <!-- Multi-Strip Chromatic Opener + Arched Hero Showcase -->
+    <section class="w-full bg-amethyst-band text-on-amethyst-band py-section-md px-page-margin relative overflow-hidden">
+      <!-- Flat geometric confetti accents (decorative only) -->
+      <div class="max-w-7xl mx-auto grid grid-cols-12 gap-gutter-xl items-center">
+        <div class="col-span-5 flex flex-col gap-gutter-lg">
+          <span data-design-text-token="label-md" class="inline-flex self-start items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-gold-tint text-on-gold-tint font-label text-label-md uppercase">Handpicked Joy</span>
+          <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg text-balance">
+            Gifting Worlds Bursting With Colour
+          </h1>
+          <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg max-w-prose text-pretty">
+            Explore 1:32 alloy diecast cars, gilded lucky charms, vibrant insulated sippers, and artisanal purses—each wrapped ready to delight.
+          </p>
+          <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+            <a href="../gift-catalog-desktop/GiftCatalogDesktop.html" data-component-id="button-accent" data-component-type="button" data-component-variant="accent" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-gold-brass text-on-gold-brass font-label text-label-lg hover:bg-gold-tint hover:text-on-gold-tint transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Explore All Gifts</span>
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+            </a>
+            <a href="../product-detail-desktop/ProductDetailDesktop.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-light-surface-container-lowest text-light-on-surface font-label text-label-lg border border-light-outline-variant hover:bg-light-surface-container transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Featured Collector Box</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Arched Image Plates (Look 1 Wireframe Signature) -->
+        <div class="col-span-7 grid grid-cols-2 gap-gutter-lg">
+          <a href="../gift-catalog-desktop/GiftCatalogDesktop.html?cat=diecast" class="group flex flex-col gap-gutter-sm bg-coral-tint text-on-coral-tint rounded-t-full rounded-b-md p-gutter-lg border border-light-outline-variant">
+            <div class="aspect-square rounded-t-full overflow-hidden bg-coral-tint flex items-center justify-center">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrA66OIEYRszrR6sJ_J9S-H0TykjMTFTnXqs9Sgl6tKattqCoTAq6nsBtrWQh3F33f37pUf5S9dLRLAa45J_hdd5-Gk0u_PoVLxiDRQnwzAsbn55UjRbloPZNlHo6Rb_7ToeylQrrxhoBd26LV1vWcsYMuo2911YfdnV3MNYo_Zx_VxihZNYY21rI0fCS9--w6jt_Xf1Y-0UN085iMqu0Qw2o6Z_q2vUmZKW42bwdWJIbnEBd0q39GNd" alt="1967 Rosso Corsa GT Alloy diecast car" class="w-full h-full object-cover transition-transform duration-state-change ease-state-change group-hover:scale-105" data-stitch-original-src="a261af7df9d55107===../../images/diecast_red_gt.jpg">
+            </div>
+            <div class="flex items-center justify-between pt-gutter-xs">
+              <span data-design-text-token="title-md" class="font-title text-title-md">Diecast Garage</span>
+              <span data-design-text-token="label-md" class="font-label text-label-md uppercase">From ₹799</span>
+            </div>
+          </a>
+
+          <a href="../gift-catalog-desktop/GiftCatalogDesktop.html?cat=purses" class="group flex flex-col gap-gutter-sm bg-amethyst-tint text-on-amethyst-tint rounded-t-full rounded-b-md p-gutter-lg border border-light-outline-variant">
+            <div class="aspect-square rounded-t-full overflow-hidden bg-amethyst-tint flex items-center justify-center">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAjA-Xx5m_WF7IxuqQ1eN07KeLSfyjvZhznAIjusiK56RFCAO8EA-AHt0EMQw08eYIIa3CbupFyjgB3Urq-pBMM9fT92P92Usvmk32SpSkg_ppc0oIIQd1pMnPDCZXOAaVq5p-chVSahQajz_yGZmMxcSwe8VKBnAEWtsVn1IDqA79uHYnX8kOuKIBUtrSqaBZGLohzqYQ7Qf3NW7ctQAIecoUbLX3NSJE_PBBCCOifnKpwze-JS2WcaIS1uYA1yUBi0g" alt="Quilted Amethyst Mini Crossbody Purse" class="w-full h-full object-cover transition-transform duration-state-change ease-state-change group-hover:scale-105" data-stitch-original-src="14be6e5bbad450a5===../../images/purse_amethyst_crossbody.jpg">
+            </div>
+            <div class="flex items-center justify-between pt-gutter-xs">
+              <span data-design-text-token="title-md" class="font-title text-title-md">Artisanal Purses</span>
+              <span data-design-text-token="label-md" class="font-label text-label-md uppercase">From ₹1,199</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Multi-Hue Category Portals Strip (4 Saturated Worlds) -->
+    <section class="w-full bg-light-surface py-section-md px-page-margin">
+      <div class="max-w-7xl mx-auto flex flex-col gap-gutter-xl">
+        <div class="flex items-end justify-between gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-light-primary">Shop By Colour World</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">Four Signature Gifting Collections</h2>
+          </div>
+          <a href="../gift-catalog-desktop/GiftCatalogDesktop.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-primary hover:underline">View Full Catalog →</a>
+        </div>
+
+        <div class="grid grid-cols-4 gap-gutter-lg items-stretch">
+          <a href="../gift-catalog-desktop/GiftCatalogDesktop.html?cat=diecast" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-md bg-coral-band text-on-coral-band transition-transform duration-state-change hover:-translate-y-0.5">
+            <div class="flex items-center justify-between">
+              <span data-design-text-token="title-lg" class="font-title text-title-lg">Diecast Cars</span>
+              <span class="material-symbols-outlined text-[22px]" aria-hidden="true">directions_car</span>
+            </div>
+            <p data-design-text-token="body-md" class="font-body text-body-md">1:32 pull-back alloys, vintage vans &amp; collector editions.</p>
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase">Shop Coral World →</span>
+          </a>
+
+          <a href="../gift-catalog-desktop/GiftCatalogDesktop.html?cat=charms" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-md bg-emerald-band text-on-emerald-band transition-transform duration-state-change hover:-translate-y-0.5">
+            <div class="flex items-center justify-between">
+              <span data-design-text-token="title-lg" class="font-title text-title-lg">Lucky Charms</span>
+              <span class="material-symbols-outlined text-[22px]" aria-hidden="true">auto_awesome</span>
+            </div>
+            <p data-design-text-token="body-md" class="font-body text-body-md">Evil-eye keyrings, brass fortune turtles &amp; desk talismans.</p>
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase">Shop Emerald World →</span>
+          </a>
+
+          <a href="../gift-catalog-desktop/GiftCatalogDesktop.html?cat=sippers" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-md bg-cobalt-band text-on-cobalt-band transition-transform duration-state-change hover:-translate-y-0.5">
+            <div class="flex items-center justify-between">
+              <span data-design-text-token="title-lg" class="font-title text-title-lg">Sippers</span>
+              <span class="material-symbols-outlined text-[22px]" aria-hidden="true">water_bottle</span>
+            </div>
+            <p data-design-text-token="body-md" class="font-body text-body-md">Double-wall insulated flasks &amp; pastel straw tumblers.</p>
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase">Shop Cobalt World →</span>
+          </a>
+
+          <a href="../gift-catalog-desktop/GiftCatalogDesktop.html?cat=purses" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-md bg-amethyst-band text-on-amethyst-band transition-transform duration-state-change hover:-translate-y-0.5">
+            <div class="flex items-center justify-between">
+              <span data-design-text-token="title-lg" class="font-title text-title-lg">Purses</span>
+              <span class="material-symbols-outlined text-[22px]" aria-hidden="true">shopping_bag</span>
+            </div>
+            <p data-design-text-token="body-md" class="font-body text-body-md">Quilted crossbodies, structured clutches &amp; cardholders.</p>
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase">Shop Amethyst World →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Shadowless Tinted Square Product Tiles Grid (Bestsellers) -->
+    <section class="w-full bg-light-surface-container-low py-section-md px-page-margin border-y border-light-outline-variant">
+      <div class="max-w-7xl mx-auto flex flex-col gap-gutter-xl">
+        <div class="flex flex-wrap items-center justify-between gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-light-secondary">Wrap It Special</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">Trending Gift Bestsellers</h2>
+          </div>
+
+          <!-- Interactive Category Filter Chips -->
+          <div class="flex flex-wrap items-center gap-gutter-sm" role="group" aria-label="Filter trending gifts">
+            <button type="button" data-filter="all" aria-pressed="true" class="filter-pill px-gutter-lg py-gutter-sm rounded-full bg-light-primary text-light-on-primary font-label text-label-md border border-light-primary transition-colors duration-state-change">All Gifts</button>
+            <button type="button" data-filter="diecast" aria-pressed="false" class="filter-pill px-gutter-lg py-gutter-sm rounded-full bg-coral-tint text-on-coral-tint font-label text-label-md border border-light-outline-variant hover:bg-coral-band hover:text-on-coral-band transition-colors duration-state-change">Diecast Cars</button>
+            <button type="button" data-filter="charms" aria-pressed="false" class="filter-pill px-gutter-lg py-gutter-sm rounded-full bg-emerald-tint text-on-emerald-tint font-label text-label-md border border-light-outline-variant hover:bg-emerald-band hover:text-on-emerald-band transition-colors duration-state-change">Lucky Charms</button>
+            <button type="button" data-filter="sippers" aria-pressed="false" class="filter-pill px-gutter-lg py-gutter-sm rounded-full bg-cobalt-tint text-on-cobalt-tint font-label text-label-md border border-light-outline-variant hover:bg-cobalt-band hover:text-on-cobalt-band transition-colors duration-state-change">Sippers</button>
+            <button type="button" data-filter="purses" aria-pressed="false" class="filter-pill px-gutter-lg py-gutter-sm rounded-full bg-amethyst-tint text-on-amethyst-tint font-label text-label-md border border-light-outline-variant hover:bg-amethyst-band hover:text-on-amethyst-band transition-colors duration-state-change">Purses</button>
+          </div>
+        </div>
+
+        <div id="home-product-grid" class="grid grid-cols-4 gap-gutter-lg items-stretch">
+          <!-- Product 1: Diecast -->
+          <article data-category="diecast" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="product-card group flex flex-col justify-between gap-gutter-md bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md">
+            <a href="../product-detail-desktop/ProductDetailDesktop.html" class="block aspect-square rounded-sm bg-coral-tint overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDrbhXMxVuR3ASHCUIZ3Wqo4hRZlMv0DlFwlzQnJ6-VB-bp55aNiOOThS--RrskHP_j1TL5-56ksK1fvnfd3MxWtM1uyG4cKcxk3nbDv6CHcRiBxaCw9JLKdqW1MH-WDpm5_2f1SEhpIfGHOJ-jaifF4ravQwUv3zSlor19DKJ7_HvUxdmqKuSmIS142mDAKf5raG43n9PRxmCL7wJkYNeZBgjbMwfj1V5Ths001PKV38MGofSX_kAP94k" alt="1967 Rosso Corsa GT Alloy" class="w-full h-full object-cover transition-transform duration-state-change group-hover:scale-105" data-stitch-original-src="1f646fe27d3950d3===/uploads/ai_generated_image_2026-11-24-03b257.png">
+            </a>
+            <header class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-coral-tint">Diecast Cars</span>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">1967 Rosso Corsa GT Alloy</h3>
+              <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface tabular-nums">₹1,299</p>
+            </header>
+            <footer>
+              <button type="button" class="add-to-bag-btn w-full inline-flex items-center justify-center gap-gutter-xs px-gutter-lg py-gutter-sm rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-on-primary-container transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Add to Bag</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Product 2: Lucky Charm -->
+          <article data-category="charms" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="product-card group flex flex-col justify-between gap-gutter-md bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md">
+            <a href="../product-detail-desktop/ProductDetailDesktop.html" class="block aspect-square rounded-sm bg-emerald-tint overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrA4r500FFDsd17V1t2J8WAF6IWp4fIcMdzZMjC9-q06N8VulcPHOPSPcz2EVlGEOa9qnlPazN2qWEq9XZ67BoLM_ZT9r_PN2oY5g0KPX7ddlABcYjK9eAcrjhOazcItjyb-BEbhlF_qWPj8cOFWlvwLQ4Zu0Ap3MiZiIabwNnb-3Hm2vabA0plrfakEiiaodi6xwGfuDTFHQsEIEgkfRHGfgWfLOz6Cp9JTRjZ3A2Yn3h5O-Qg0mn2KJYxOAg" alt="Turquoise Evil-Eye Brass Charm" class="w-full h-full object-cover transition-transform duration-state-change group-hover:scale-105" data-stitch-original-src="ca20faf35c0fd33d===../../images/lucky_charm_evileye.jpg">
+            </a>
+            <header class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-emerald-tint">Lucky Charms</span>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Turquoise Evil-Eye Keyring</h3>
+              <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface tabular-nums">₹549</p>
+            </header>
+            <footer>
+              <button type="button" class="add-to-bag-btn w-full inline-flex items-center justify-center gap-gutter-xs px-gutter-lg py-gutter-sm rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-on-primary-container transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Add to Bag</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Product 3: Sipper -->
+          <article data-category="sippers" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="product-card group flex flex-col justify-between gap-gutter-md bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md">
+            <a href="../product-detail-desktop/ProductDetailDesktop.html" class="block aspect-square rounded-sm bg-cobalt-tint overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBuQbhRv-VoEVyb8k75Roy14xZxJPxmDfkwbwSu3wZqYofa9PZa0PgmStwALhlD9UvUkC7EzPpf7g-IFBlKE5Eyrnxrt9M4-vuXbhpsz_4HerF2xNd4gflX6Z8hbnZCGxAWP8BGMSwsVXAzoGkwPJ-V3FyRDaP4RzbjegZbkeFBl1wdmM4ZQBenqqSdGjZCZUasRyhsUGzMaO-H0jbahnz2xvj_wkTij3_ECcdb1Qx7ngQKKR3XVDz8WNCGvKg" alt="Cobalt Coral-Lid Insulated Sipper" class="w-full h-full object-cover transition-transform duration-state-change group-hover:scale-105" data-stitch-original-src="8f696f9e1bd8bf4e===../../images/sipper_cobalt_flask.jpg">
+            </a>
+            <header class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-cobalt-tint">Sippers</span>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Cobalt Coral-Lid Flask 600ml</h3>
+              <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface tabular-nums">₹899</p>
+            </header>
+            <footer>
+              <button type="button" class="add-to-bag-btn w-full inline-flex items-center justify-center gap-gutter-xs px-gutter-lg py-gutter-sm rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-on-primary-container transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Add to Bag</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Product 4: Purse -->
+          <article data-category="purses" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="product-card group flex flex-col justify-between gap-gutter-md bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md">
+            <a href="../product-detail-desktop/ProductDetailDesktop.html" class="block aspect-square rounded-sm bg-amethyst-tint overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAjA-Xx5m_WF7IxuqQ1eN07KeLSfyjvZhznAIjusiK56RFCAO8EA-AHt0EMQw08eYIIa3CbupFyjgB3Urq-pBMM9fT92P92Usvmk32SpSkg_ppc0oIIQd1pMnPDCZXOAaVq5p-chVSahQajz_yGZmMxcSwe8VKBnAEWtsVn1IDqA79uHYnX8kOuKIBUtrSqaBZGLohzqYQ7Qf3NW7ctQAIecoUbLX3NSJE_PBBCCOifnKpwze-JS2WcaIS1uYA1yUBi0g" alt="Quilted Amethyst Mini Crossbody" class="w-full h-full object-cover transition-transform duration-state-change group-hover:scale-105" data-stitch-original-src="14be6e5bbad450a5===../../images/purse_amethyst_crossbody.jpg">
+            </a>
+            <header class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-amethyst-tint">Purses</span>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Quilted Amethyst Crossbody</h3>
+              <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface tabular-nums">₹1,599</p>
+            </header>
+            <footer>
+              <button type="button" class="add-to-bag-btn w-full inline-flex items-center justify-center gap-gutter-xs px-gutter-lg py-gutter-sm rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-on-primary-container transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Add to Bag</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Product 5: Diecast Van -->
+          <article data-category="diecast" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="product-card group flex flex-col justify-between gap-gutter-md bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md">
+            <a href="../product-detail-desktop/ProductDetailDesktop.html" class="block aspect-square rounded-sm bg-coral-tint overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBEKBLMZjUon9-BXQsTyOsiC8dnf7v0e8nY-Tr0FohuxE6v43KP3Co-02h506W52lKLBt0pZ_09U9gzIoX2Z7WMUa_nLBKtUDaOAghfiGXm2E3HOmPTf80KUugGHpsLc6Ku6L0rJtJYS9UmHQWdruKR3Q_1O5zPRqCJZsS8vFWRYr5uRhRX9wt9nosh5LVe6APCJoXCrN-cmUwNeoZVdo5QfO_s-UdwcwzticIaAdMbzLCLaK-USIYYePM" alt="Teal Retro Camper Van Diecast" class="w-full h-full object-cover transition-transform duration-state-change group-hover:scale-105" data-stitch-original-src="847d0f9e220fc8d6===../../images/diecast_teal_van.jpg">
+            </a>
+            <header class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-coral-tint">Diecast Cars</span>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Teal Retro Camper Van 1:32</h3>
+              <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface tabular-nums">₹949</p>
+            </header>
+            <footer>
+              <button type="button" class="add-to-bag-btn w-full inline-flex items-center justify-center gap-gutter-xs px-gutter-lg py-gutter-sm rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-on-primary-container transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Add to Bag</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Product 6: Fortune Turtle -->
+          <article data-category="charms" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="product-card group flex flex-col justify-between gap-gutter-md bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md">
+            <a href="../product-detail-desktop/ProductDetailDesktop.html" class="block aspect-square rounded-sm bg-gold-tint overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrA-lptJ4av9_KrtFoz5dva5DA1QSYcYJTbvnW2WwVjevHXuzIY1XXBKV75g49nyTowJZaX-DTT-ji-X8Z4LzTJkwTBKNBoL3CcEw-8o6A-L46kzxo4FsUIKDO1V8QqZHqx_F5iOv2LeSp9kbyC5vswRH5vU4AUktqjuKQjtjrHsW5s5iLSONbYRzkpMhUHP2Xjp-FvT339fs5JmNwS9iAAryRh40XzPINmCVyzp6OhvKKfoq1sfyWk1m7ejvQ" alt="Gilded Brass Fortune Turtle" class="w-full h-full object-cover transition-transform duration-state-change group-hover:scale-105" data-stitch-original-src="268b8e8ab16abd21===../../images/lucky_charm_turtle.jpg">
+            </a>
+            <header class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-gold-tint">Lucky Charms</span>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Gilded Brass Fortune Turtle</h3>
+              <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface tabular-nums">₹699</p>
+            </header>
+            <footer>
+              <button type="button" class="add-to-bag-btn w-full inline-flex items-center justify-center gap-gutter-xs px-gutter-lg py-gutter-sm rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-on-primary-container transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Add to Bag</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Product 7: Pastel Sipper -->
+          <article data-category="sippers" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="product-card group flex flex-col justify-between gap-gutter-md bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md">
+            <a href="../product-detail-desktop/ProductDetailDesktop.html" class="block aspect-square rounded-sm bg-cobalt-tint overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAQQCTCdaOgmOr9lt1UIbyKdkf46waocGrsqoDCrcmqSAWaqrHptpUG_7EyyGKNwQ2ut0b1LCLEkdIgHTJIIt0Yh2TfDGREpisaMGIdu_I9DF9lLBY5x0zlzRIawkJNmZsQmwfIXvwDYDYx4acUUj5ZG4y_dja18M4agnDpMi3xlt0wt3KY67KKJeRpkBu8kI9tIaWRLndOseeVXJr9taUjW01slcacz2lTMWhtYuU4DqTzdeG6vJse0ihARTZKT-Sx" alt="Lavender Mint Straw Tumbler" class="w-full h-full object-cover transition-transform duration-state-change group-hover:scale-105" data-stitch-original-src="2e1528d65c40fda6===../../images/sipper_lavender_tumbler.jpg">
+            </a>
+            <header class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-cobalt-tint">Sippers</span>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Lavender Mint Straw Tumbler</h3>
+              <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface tabular-nums">₹749</p>
+            </header>
+            <footer>
+              <button type="button" class="add-to-bag-btn w-full inline-flex items-center justify-center gap-gutter-xs px-gutter-lg py-gutter-sm rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-on-primary-container transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Add to Bag</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Product 8: Coral Clutch -->
+          <article data-category="purses" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="product-card group flex flex-col justify-between gap-gutter-md bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md">
+            <a href="../product-detail-desktop/ProductDetailDesktop.html" class="block aspect-square rounded-sm bg-coral-tint overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBJb2-v1wF8N48Veg4skZFzmS5940OsqftR2jnbvexQmwFGhUDZf0NEWaBR0sFU_6g5hUELqEK8fUjCYwQ4c1Gt3fAvXnBXMGhbQDNpcWdCaxsznuRUkiLKfp2oDDvh_cQDiVscgiOsMmA8kgscLyHg-s4PO0Tz3Gek9aP7XLnnky7AiFlFIHS-E4613ar1Uv8ovbH11eltRuwXhsFROBgDlrOLjXhYmPtCMCZPRqOFj-caG-QEN0XySg53Mw" alt="Berry Coral Structured Clutch" class="w-full h-full object-cover transition-transform duration-state-change group-hover:scale-105" data-stitch-original-src="a8b97f0ad1b9ed17===../../images/purse_coral_clutch.jpg">
+            </a>
+            <header class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-coral-tint">Purses</span>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Berry Coral Brass Clutch</h3>
+              <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface tabular-nums">₹1,399</p>
+            </header>
+            <footer>
+              <button type="button" class="add-to-bag-btn w-full inline-flex items-center justify-center gap-gutter-xs px-gutter-lg py-gutter-sm rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-on-primary-container transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Add to Bag</span>
+              </button>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Occasion Strip (Gold & Berry Chromatic Band) -->
+    <section class="w-full bg-gold-tint text-on-gold-tint py-section-md px-page-margin">
+      <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-gutter-xl">
+        <div class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-md" class="font-label text-label-md uppercase">Celebrate Every Moment</span>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg">Shop By Occasion</h2>
+        </div>
+        <div class="flex flex-wrap items-center gap-gutter-md">
+          <a href="../gift-catalog-desktop/GiftCatalogDesktop.html" class="inline-flex items-center gap-gutter-xs px-gutter-lg py-gutter-sm rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-md hover:bg-coral-band hover:text-on-coral-band transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">cake</span>
+            <span data-design-text-token="label-md">Birthdays</span>
+          </a>
+          <a href="../gift-catalog-desktop/GiftCatalogDesktop.html" class="inline-flex items-center gap-gutter-xs px-gutter-lg py-gutter-sm rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-md hover:bg-emerald-band hover:text-on-emerald-band transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">celebration</span>
+            <span data-design-text-token="label-md">Festivals &amp; Diwali</span>
+          </a>
+          <a href="../gift-catalog-desktop/GiftCatalogDesktop.html" class="inline-flex items-center gap-gutter-xs px-gutter-lg py-gutter-sm rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-md hover:bg-cobalt-band hover:text-on-cobalt-band transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">work</span>
+            <span data-design-text-token="label-md">Desk &amp; Return Gifts</span>
+          </a>
+          <a href="../gift-catalog-desktop/GiftCatalogDesktop.html" class="inline-flex items-center gap-gutter-xs px-gutter-lg py-gutter-sm rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-md hover:bg-amethyst-band hover:text-on-amethyst-band transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">favorite</span>
+            <span data-design-text-token="label-md">Anniversaries</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared Shell Footer -->
+  <footer class="w-full bg-light-surface-container text-light-on-surface border-t border-light-outline-variant py-section-md px-page-margin">
+    <div class="max-w-7xl mx-auto grid grid-cols-4 gap-gutter-xl">
+      <div class="flex flex-col gap-gutter-sm">
+        <div class="flex items-center gap-gutter-sm">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDGrRGBWz_YaCu3V7DI9OaLe4KVw0RkLIa5hk1n8ABoppaaMWpRln-AhO8TR2b_AyjJP-ZatZ1TaCgRP1IkloNx6kRnQDpxyct0j_gC3vRlWiz69vNAi_X3FUxz96VI5C1QlOOV8bKGuXCMdnY0wNQhJjdZygcc6aqBFu_SDnn3G5DZsTpYx37eNNfCTUjbtg6TC_jOcZeUtOzs2F-kmSHtz04ONHx98dLhVl53eOHHwuyNyzWBIIBoRSpiJJfl" alt="Dinesh Emporium emblem" class="w-10 h-10 rounded-full object-cover border border-light-outline-variant" data-stitch-original-src="b45ee93978c04fc8===../../images/dinesh_emporium_logo.jpg">
+          <span data-design-text-token="title-md" class="font-title text-title-md">Dinesh Emporium</span>
+        </div>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Gifts for every occasion—curated diecast cars, lucky charms, sippers, and purses.</p>
+      </div>
+      <div class="flex flex-col gap-gutter-sm">
+        <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-light-on-surface-variant">Collections</span>
+        <a href="../gift-catalog-desktop/GiftCatalogDesktop.html?cat=diecast" data-design-text-token="body-md" class="font-body text-body-md hover:text-light-primary">Diecast Cars</a>
+        <a href="../gift-catalog-desktop/GiftCatalogDesktop.html?cat=charms" data-design-text-token="body-md" class="font-body text-body-md hover:text-light-primary">Lucky Charms</a>
+        <a href="../gift-catalog-desktop/GiftCatalogDesktop.html?cat=sippers" data-design-text-token="body-md" class="font-body text-body-md hover:text-light-primary">Insulated Sippers</a>
+        <a href="../gift-catalog-desktop/GiftCatalogDesktop.html?cat=purses" data-design-text-token="body-md" class="font-body text-body-md hover:text-light-primary">Artisanal Purses</a>
+      </div>
+      <div class="flex flex-col gap-gutter-sm">
+        <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-light-on-surface-variant">Gifting Care</span>
+        <a href="../cart-checkout-desktop/CartCheckoutDesktop.html" data-design-text-token="body-md" class="font-body text-body-md hover:text-light-primary">Gift Wrap &amp; Notes</a>
+        <a href="../gift-catalog-desktop/GiftCatalogDesktop.html" data-design-text-token="body-md" class="font-body text-body-md hover:text-light-primary">Bulk Return Gifts</a>
+        <a href="../cart-checkout-desktop/CartCheckoutDesktop.html" data-design-text-token="body-md" class="font-body text-body-md hover:text-light-primary">Track Your Order</a>
+      </div>
+      <div class="flex flex-col gap-gutter-sm">
+        <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-light-on-surface-variant">Visit &amp; Contact</span>
+        <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">hello@dineshemporium.in</span>
+        <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Mon–Sat, 10:00 AM – 8:00 PM</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var bagCountEl = document.getElementById('header-bag-count');
+      var count = 3;
+      document.querySelectorAll('.add-to-bag-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          count += 1;
+          if (bagCountEl) {
+            bagCountEl.querySelector('span').textContent = String(count);
+          }
+          var label = btn.querySelector('span');
+          if (label) {
+            label.textContent = 'Added to Bag';
+            setTimeout(function () { label.textContent = 'Add to Bag'; }, 1200);
+          }
+        });
+      });
+
+      var filterButtons = document.querySelectorAll('.filter-pill');
+      var cards = document.querySelectorAll('.product-card');
+      filterButtons.forEach(function (pill) {
+        pill.addEventListener('click', function () {
+          var target = pill.getAttribute('data-filter');
+          filterButtons.forEach(function (b) { b.setAttribute('aria-pressed', b === pill ? 'true' : 'false'); });
+          cards.forEach(function (card) {
+            if (target === 'all' || card.getAttribute('data-category') === target) {
+              card.hidden = false;
+            } else {
+              card.hidden = true;
+            }
+          });
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>
